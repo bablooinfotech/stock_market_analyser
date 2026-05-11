@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+
+# Database
+motor
+
+# Config & validation
+pydantic
+pydantic-settings
+email-validator
+
+# Auth
+bcrypt
+python-jose[cryptography]
+
+# AWS
+boto3
+
+# Redis (async)
+redis>=4.5.0
+
+# File upload
+python-multipart
+
+# Utilities
+python-dotenv
+
+# Optional (recommended for performance/logging)
+orjson
